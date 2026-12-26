@@ -35,7 +35,7 @@ Test R² for each model:
 
 ## Poster and presentation
 - [Research poster](research-poster.png)
-- [Research poster](research-presentation.png)
+- [Research presenation](research-presentation.png)
 
 ## Author
 Mikayla Chia
